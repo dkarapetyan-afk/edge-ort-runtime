@@ -47,7 +47,7 @@ pipewire = { version = "0.10", optional = true }
 ndarray = "0.17"
 # WAV file AudioSource + ASR smoke fixtures
 hound = "3.5"
-uniffi = { version = "0.32", features = ["cli"], optional = true }
+uniffi = { version = "0.33", features = ["cli"], optional = true }
 
 [target.'cfg(not(target_os = "android"))'.dependencies]
 eframe = "0.36"
